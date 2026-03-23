@@ -1,0 +1,20 @@
+{
+	"/": [
+		"src/routes/+page.server.ts"
+	],
+	"/api/generate": [
+		"src/routes/api/generate/+server.ts"
+	],
+	"/api/pages": [
+		"src/routes/api/pages/+server.ts"
+	],
+	"/api/upload": [
+		"src/routes/api/upload/+server.ts"
+	],
+	"/dashboard": [
+		"src/routes/dashboard/+page.server.ts"
+	],
+	"/study/[slug]": [
+		"src/routes/study/[slug]/+page.server.ts"
+	]
+}
